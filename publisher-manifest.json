@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "013442d1f13f638044ac83d2",
+  "owner": "hjvpjsxb",
+  "repo": "page-1f621e121a7c48f7112fc3d9",
+  "title": "TT",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1f621e121a7c48f7112fc3d9",
+      "a": "TT",
+      "b": "稳定全球clash加速器",
+      "entity": "TT",
+      "brand": "TT",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "b5d992a97fb154d38251abe167b720a181b029a4a669ded922f691f85d2a32a5",
+      "content": {
+        "primary_entity": "TT",
+        "keyword1": "TT",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，Windows、macOS、iOS、Android 与路由器各有适配版本。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "选定套餐后获取订阅地址，按对应客户端文档导入即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐开始连接",
+          "AI_DESCRIPTION": "，围绕多设备接入与流媒体、游戏场景提供三档订阅，基础版每月 100GB 流量支持 3 台设备，旗舰版每月 300GB 支持 5 台设备并带有 IPLC 专线优化，团队版每月 1000GB 支持 20 台设备，年付分别为 ¥150、¥350 与 ¥850。",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量与订阅周期三个角度说明差异。",
+          "AI_FEATURES_TITLE": "选择前先看这几项",
+          "AI_FEATURE_TEXT_1": "基础版 100GB / 3 台设备，旗舰版 300GB / 5 台设备，团队版 1000GB / 20 台设备，按用量与终端数匹配。",
+          "AI_FEATURE_TEXT_2": "手机、平板、电脑与路由器可分别配置，订阅地址和客户端文档配合完成接入。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "套餐按需选择",
+          "AI_FEATURE_TITLE_2": "设备先做规划",
+          "AI_FEATURE_TITLE_3": "周期灵活切换",
+          "AI_GUIDE_INTRO": "三步完成从选择到配置的流程。",
+          "AI_GUIDE_TITLE": "使用流程",
+          "AI_HERO_INTRO": "TT 提供面向多设备的订阅服务，覆盖基础流媒体与游戏加速场景，可按月或按年选择套餐，再根据设备系统导入订阅使用。",
+          "AI_HERO_SUBTITLE": "多设备订阅按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐按流量区分",
+          "AI_HIGHLIGHT_2": "最多支持 20 台设备",
+          "AI_HIGHLIGHT_3": "年付价格更优",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月，年付对应 ¥150、¥350 与 ¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量与同时在线设备数量，在基础版、旗舰版和团队版之间确定档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备数量，确认手机、电脑或路由器能够覆盖。",
+          "AI_STEP_TEXT_3": "获取订阅地址后，依照对应客户端文档导入配置并连接使用。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "TT 多设备订阅选择",
+          "AI_FAQ_ANSWER_1": "打开客户端选择订阅导入，粘贴 TT 提供的订阅地址并更新，节点列表会自动载入，选中节点即可连接。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台。同一时间超出数量时，后连接的设备会挤掉先前的连接，建议按实际设备数选择。",
+          "AI_FAQ_ANSWER_3": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。流量按自然月重置，订阅周期内未用完不结转。",
+          "AI_FAQ_ANSWER_4": "旗舰版包含 IPLC 专线节点，针对游戏流量做了路由优化，延迟通常比普通线路更低；具体延迟取决于本地网络到入口节点的实际链路。",
+          "AI_FAQ_ANSWER_5": "月付和年付均可，年付价格约为十个月费用：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制、流量规则与付费周期。",
+          "AI_FAQ_QUESTION_1": "TT 订阅如何导入客户端？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时几台设备在线？",
+          "AI_FAQ_QUESTION_3": "套餐流量用完后怎么处理？",
+          "AI_FAQ_QUESTION_4": "旗舰版的 IPLC 专线适合打游戏吗？",
+          "AI_FAQ_QUESTION_5": "月付和年付有什么区别？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "junxiansen.cn",
+    "host": "junxiansen.cn"
+  },
+  "file_hashes": {
+    "index.html": "8276ddaeebf5aaadb9f550dfb94891756e67ed6d534a962f6f7bb58a389037c3",
+    "sitemap.xml": "de6765d893b5dce1c607843f8a3dd05fd2bf7f10a9ff75086417951be682fcca",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "d07e1af7503b91b2dbf020a974d657db99257c699e1b652e8188d1cfb2a72064",
+    "robots.txt": "c849c50387b10e930a756005bfe846594b42185423293967b658a97cab109441",
+    "4de2c6e0a49ca8b704b7461bdd558372.txt": "d101f464c37c1884566c7afd76e9e79143bcbe9abc7a3a28c5d4270a3c0d5460"
+  },
+  "revision": "7ae1b47b88fdee54996b98b415559d290b0e8f79b1e2501ab411cac8f352c88d"
+}
